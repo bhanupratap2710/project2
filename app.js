@@ -1,4 +1,5 @@
 // This is a symon says game - game
+// This is a symon says play
 
 let gameSeq = [];
 let userSeq = [];
