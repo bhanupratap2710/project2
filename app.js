@@ -1,3 +1,5 @@
+// This is a symon says game
+
 let gameSeq = [];
 let userSeq = [];
 
